@@ -1,32 +1,58 @@
-# blog pessoal
+# Portal Pessoal & Plataforma de Estudos
 
-Blog pessoal para aplicar tudo que eu aprendi e acompanhar meu progresso em outras atividades pessoais.
+Aplicação web desenvolvida para centralizar ferramentas de organização pessoal, acompanhamento de métricas de aprendizado e vitrine de projetos digitais. O projeto foi concebido como um laboratório prático de front-end, evoluindo de páginas estáticas para recursos interativos com manipulação de dados e visualização gráfica.
 
-## Introdução
+---
 
-O projeto foi criado para contribuir com o meu apredizado, fora e dentro do mundo da programação. A ideia inicial é a criação de um blog pessoal para me ajudar a estudar para o PSCPP (Processo Seletivo à Categoria de Praticante de Prático) e realizar a organização e desenvolvimento de outros projetos pessoais, como uma 'Landing Page' do meu canal de streaming (Cabaxi Roxo).
+## 🎯 Objetivo do Projeto
 
-## Objetivo
+Construir uma aplicação web modular e responsiva aplicando boas práticas de semântica, estilização e interatividade, servindo tanto como ferramenta real de produtividade quanto como vitrine de evolução técnica em desenvolvimento front-end.
 
-Foi criado para uso pessoal, ainda não podendo estar disponível ao público.
-Para quaisquer dúvidas entrar em contato com o criado do projeto.
-Mantido e criado por: Lucas Pereira.
+---
 
-## Funcionaliades
+## 🚀 Funcionalidades & Roadmap
 
-Dentro do projeto é possível encontrar funcionaliades de vários níveis de dificuldade espalhadas pelos assuntos do blog. A medida que fui estudando sobre desenvolvimento web fui acrescentando funcionalidades, deixando-o mais estruturado e mais bonito. Algumas das coisas que podem ser encontradas no site:
+As funcionalidades foram planejadas em etapas incrementais de complexidade:
 
-- Tabela com crônograma de estudo (HTML e CSS);
-- Flash cards com conteúdos do PSCPP; (falta fazer)
-- Calculo de progressão dos estudos (falta fazer)
-- Gráfico de progresso, média das notas (falta fazer)
-- Galeria dos distintivos do canal do Cabaxi Roxo (falta fazer)
+- [x] **Estrutura Base & Cronograma:** Tabela responsiva para organização de rotinas e trilhas de estudo (HTML5 & CSS3).
+- [ ] **Sistema de Flash Cards:** Cards interativos com animação para revisão ativa de conteúdos e perguntas/respostas.
+- [ ] **Calculadora de Progressão:** Lógica em JavaScript para cálculo automático de percentual de conclusão de metas e módulos.
+- [ ] **Dashboard de Desempenho:** Gráficos dinâmicos para acompanhamento de evolução e média de notas ao longo do tempo.
+- [ ] **Galeria Interativa:** Vitrine visual com sistema de exibição para badges e conquistas digitais.
 
-## Instalação e execução do projeto (projeto futuro)
+---
 
-## Uso do projeto (projeto futuro)
+## 🛠️ Tecnologias Utilizadas
 
-## Créditos
+- **HTML5:** Estruturação semântica do conteúdo e tabelas.
+- **CSS3:** Estilização responsiva, layout moderno e animações de interface.
+- **JavaScript (ES6+):** *(Em implementação)* Manipulação do DOM, lógica de cálculo de progresso, interatividade dos flash cards e renderização de gráficos.
 
-- Trilha Frontend do guia [roadmap](https://roadmap.sh/)
-- Playlist "[HTML & CSS for beginners](https://youtube.com/playlist?list=PL4-IK0AVhVjM0xE0K2uZRvsM7LkIhsPT-)" do canal Kevin Powel
+---
+
+## ⚙️ Como Executar o Projeto Localmente
+
+Por ser uma aplicação front-end leve, não requer instalação complexa de dependências para visualização:
+
+1. Clone este repositório:
+
+    git clone https://github.com/llucascpereira/study-hub-dashboard.git
+
+2. Acesse a pasta do projeto:
+
+    cd study-hub-dashboard
+
+3. Abra o arquivo `index.html` diretamente no seu navegador de preferência *(ou utilize a extensão **Live Server** no VS Code para recarregamento automático)*.
+
+---
+
+## 📚 Referências e Base de Estudo
+
+- Trilha Front-end — [Roadmap.sh](https://roadmap.sh/)
+- Arquitetura CSS e Responsividade — [HTML & CSS for Beginners (Kevin Powell)](https://youtube.com/playlist?list=PL4-IK0AVhVjM0xE0K2uZRvsM7LkIhsPT-)
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido e mantido por **Lucas Pereira** — [LinkedIn](https://www.linkedin.com/in/llucascpereira)
